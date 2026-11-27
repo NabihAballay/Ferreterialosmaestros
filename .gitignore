@@ -1,0 +1,33 @@
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+*.log
+
+# Java / Backend
+target/
+*.class
+*.jar
+!.mvn/wrapper/*.jar
+.mvn/timing.properties
+HELP.md
+
+# IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Entorno y secretos (NUNCA subir)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sistema
+.DS_Store
+Thumbs.db
